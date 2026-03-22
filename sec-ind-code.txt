@@ -1,0 +1,157 @@
+Sector and Industry Codes (Format: XXXX)
+00: Technology
+  0001: Semiconductors
+  0002: Software - Infrastructure
+  0003: Consumer Electronics
+  0004: Software - Application
+  0005: Information Technology Services
+  0006: Communication Equipment
+  0007: Semiconductor Equipment & Materials
+  0008: Computer Hardware
+  0009: Electronic Components
+  0010: Scientific & Technical Instruments
+  0011: Solar
+  0012: Electronics & Computer Distribution
+01: Financial Services
+  0101: Banks - Diversified
+  0102: Credit Services
+  0103: Asset Management
+  0104: Insurance - Diversified
+  0105: Banks - Regional
+  0106: Capital Markets
+  0107: Financial Data & Stock Exchanges
+  0108: Insurance - Property & Casualty
+  0109: Insurance Brokers
+  0110: Insurance - Life
+  0111: Insurance - Specialty
+  0112: Mortgage Finance
+  0113: Insurance - Reinsurance
+  0114: Shell Companies
+  0115: Financial Conglomerates
+02: Consumer Cyclical
+  0201: Internet Retail
+  0202: Auto Manufacturers
+  0203: Restaurants
+  0204: Home Improvement Retail
+  0205: Travel Services
+  0206: Specialty Retail
+  0207: Apparel Retail
+  0208: Residential Construction
+  0209: Footwear & Accessories
+  0210: Packaging & Containers
+  0211: Lodging
+  0212: Auto & Truck Dealership
+  0213: Auto Parts
+  0214: Gambling
+  0215: Resorts & Casinos
+  0216: Leisure
+  0217: Apparel Manufacturing
+  0218: Personal Services
+  0219: Furnishings, Fixtures & Appliances
+  0220: Recreational Vehicles
+  0221: Luxury Goods
+  0222: Department Stores
+  0223: Textile Manufacturing
+03: Healthcare
+  0301: Drug Manufacturers - General
+  0302: Healthcare Plans
+  0303: Medical Devices
+  0304: Biotechnology
+  0305: Diagnostics & Research
+  0306: Medical Instruments & Supplies
+  0307: Medical Care Facilities
+  0308: Drug Manufacturers - Specialty & Generic
+  0309: Medical Distribution
+  0310: Health Information Services
+  0311: Pharmaceutical Retailers
+04: Industrials
+  0401: Aerospace & Defense
+  0402: Specialty Industrial Machinery
+  0403: Railroads
+  0404: Farm & Heavy Construction Machinery
+  0405: Building Products & Equipment
+  0406: Specialty Business Services
+  0407: Integrated Freight & Logistics
+  0408: Engineering & Construction
+  0409: Waste Management
+  0410: Conglomerates
+  0411: Industrial Distribution
+  0412: Rental & Leasing Services
+  0413: Electrical Equipment & Parts
+  0414: Airlines
+  0415: Trucking
+  0416: Consulting Services
+  0417: Tools & Accessories
+  0418: Pollution & Treatment Controls
+  0419: Metal Fabrication
+  0420: Security & Protection Services
+  0421: Marine Shipping
+  0422: Infrastructure Operations
+  0423: Staffing & Employment Services
+  0424: Airports & Air Services
+  0425: Business Equipment & Supplies
+05: Communication Services
+  0501: Internet Content & Information
+  0502: Telecom Services
+  0503: Entertainment
+  0504: Electronic Gaming & Multimedia
+  0505: Advertising Agencies
+  0506: Publishing
+  0507: Broadcasting
+06: Consumer Defensive
+  0601: Discount Stores
+  0602: Household & Personal Products
+  0603: Beverages - Non-Alcoholic
+  0604: Tobacco
+  0605: Packaged Foods
+  0606: Confectioners
+  0607: Grocery Stores
+  0608: Food Distribution
+  0609: Farm Products
+  0610: Beverages - Brewers
+  0611: Education & Training Services
+  0612: Beverages - Wineries & Distilleries
+07: Energy
+  0701: Oil & Gas Integrated
+  0702: Oil & Gas Midstream
+  0703: Oil & Gas E&P
+  0704: Oil & Gas Equipment & Services
+  0705: Oil & Gas Refining & Marketing
+  0706: Uranium
+  0707: Oil & Gas Drilling
+  0708: Thermal Coal
+08: Real Estate
+  0801: REIT - Specialty
+  0802: REIT - Industrial
+  0803: REIT - Retail
+  0804: REIT - Residential
+  0805: REIT - Healthcare Facilities
+  0806: Real Estate Services
+  0807: REIT - Office
+  0808: REIT - Diversified
+  0809: REIT - Mortgage
+  0810: REIT - Hotel & Motel
+  0811: Real Estate - Development
+  0812: Real Estate - Diversified
+09: Basic Materials
+  0901: Specialty Chemicals
+  0902: Gold
+  0903: Building Materials
+  0904: Copper
+  0905: Steel
+  0906: Agricultural Inputs
+  0907: Chemicals
+  0908: Other Industrial Metals & Mining
+  0909: Lumber & Wood Production
+  0910: Aluminum
+  0911: Other Precious Metals & Mining
+  0912: Coking Coal
+  0913: Paper & Paper Products
+  0914: Silver
+10: Utilities
+  1001: Utilities - Regulated Electric
+  1002: Utilities - Renewable
+  1003: Utilities - Diversified
+  1004: Utilities - Independent Power Producers
+  1005: Utilities - Regulated Gas
+  1006: Utilities - Regulated Water
